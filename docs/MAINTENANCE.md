@@ -61,7 +61,7 @@ The work panels summarize responsibilities documented in the original résumé a
 
 Open the page on desktop and a narrow screen. Check navigation, the five expandable controls, all download links, and the contact actions. Scroll through the hero and lower sections. Try the motion toggle and keyboard navigation.
 
-Editing GitHub updates the repository. The live Netlify site updates only after a deployment or after you explicitly connect the repository to that Netlify project for automatic deployment.
+Editing GitHub updates the repository. GitHub Pages then updates the live site automatically, usually within a few minutes.
 
 ## Dependencies and assets
 
