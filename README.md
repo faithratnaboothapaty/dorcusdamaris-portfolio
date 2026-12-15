@@ -2,7 +2,7 @@
 
 A responsive professional portfolio for **Faithratna Dorcusdamaris Boothapaty**, Digital Operations Manager with a background in project coordination, civil engineering, and engineering management.
 
-**Live website:** [dorcusdamaris-portfolio.netlify.app](https://dorcusdamaris-portfolio.netlify.app/)
+**Live website:** [faithratnaboothapaty.github.io/dorcusdamaris-portfolio](https://faithratnaboothapaty.github.io/dorcusdamaris-portfolio/)
 
 ![Portfolio home page](docs/portfolio-preview.jpg)
 
@@ -20,7 +20,7 @@ To view it on your own computer, download the project and open `index.html` in a
 - HTML for content and page structure.
 - CSS for the responsive layout, dark theme, and visual effects.
 - JavaScript for navigation, scroll effects, menus, motion controls, and contact actions.
-- Netlify for the current website hosting.
+- GitHub Pages for the website hosting.
 
 The website has no framework, package installation, compilation step, database, or server-side application. All required website assets are included locally. Typography uses a system-font fallback stack, so there is no font service to configure.
 
@@ -65,15 +65,9 @@ python -m http.server 8000
 
 On Windows, `py -m http.server 8000` is an alternative when the Python launcher is installed. Open [localhost:8000](http://localhost:8000). Press `Ctrl+C` in the terminal to stop the server.
 
-## Netlify settings
+## Hosting
 
-| Setting | Value |
-| --- | --- |
-| Base directory | Repository root |
-| Build command | Leave empty |
-| Publish directory | `.` |
-
-The included `netlify.toml` specifies the publish directory. Uploading this project to GitHub stores the source code; connecting that repository to the existing Netlify project is a separate step for future automatic deployments.
+The website is published with GitHub Pages from the `main` branch. Changes saved to this repository appear on the live site after a few minutes. The included `netlify.toml` is only needed if the site is also hosted on Netlify.
 
 ## Editing
 
