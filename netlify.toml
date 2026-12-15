@@ -1,0 +1,3 @@
+# Plain static HTML/CSS/JavaScript site. No build command is required.
+[build]
+  publish = "."
