@@ -92,6 +92,9 @@
 .ai-panel li { padding:11px 18px; border:1px solid rgba(220,207,191,.3); border-radius:9px; background:rgba(255,255,255,.045); color:var(--fg); line-height:1.4; transition:border-color .25s,transform .25s; } .ai-panel li:hover { border-color:#c9b3a2; transform:translateY(-3px); }
 @media (max-width:800px) { .ai-panel { grid-template-columns:1fr; } }
 
+/* Contact photo */
+.contact-photo { display:block; width:clamp(150px,15vw,210px); height:auto; aspect-ratio:1; object-fit:cover; border-radius:50%; border:1px solid var(--line); margin:22px 0 28px; }
+
 @keyframes viewer { from { opacity:0; transform:translateY(26px) scale(.985); } }
 @media (prefers-reduced-motion:no-preference) { html:not(.motion-paused) .viewer[open] { animation:viewer .5s cubic-bezier(.16,1,.3,1); } ::view-transition-group(*) { animation-duration:.5s; animation-timing-function:cubic-bezier(.16,1,.3,1); } }
 @media (max-width:1199px) { .project-card { --cp:28px; } .hero-title.hero-name { font-size:8.4vw; } }
