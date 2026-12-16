@@ -7,6 +7,9 @@
 | Name, introduction, experience, skills, education, coursework | `index.html` |
 | Colors, sizes, spacing, mobile layout | `styles.css` |
 | Headline transitions, portrait parallax, navigation, intro timing | `app.js` |
+| Project pictures | Replace files in `assets/projects`; captions are in each picture's `data-caption` in `index.html` |
+| Project filters and viewer | `extras.js` and `extras.css` |
+| Sample schedule simulation | `sim.js` |
 | Home and About photos | Replace the corresponding `.webp` files in `assets` |
 | Résumé documents | Replace the `.pdf` and `.docx` files in `assets` using the existing filenames |
 | Email address | Update the email links and form action in `index.html`, and the `email` constant in `app.js` |
@@ -45,24 +48,26 @@ The résumé filenames preserve the original uploaded documents. The links use t
 | --- | --- |
 | Header résumé dropdown | Opens PDF and Word download choices; Escape and outside clicks close it |
 | Mobile navigation | Opens from the menu button; closes on navigation, Escape, or a return to desktop width |
-| Two work panels | Native expandable panels describing construction and academic-operations experience |
+| Project cards | Open a larger view; arrow keys move between projects and Escape closes it |
+| Project filters | Show all, construction, research, or business and team projects |
+| Sample schedule | Drag a task or use the slider to add a delay; numbers are examples |
 | Graduate coursework | Expands the ten-course table |
 | Professional development | Expands the three training entries |
 | Intro | Runs once per browser session when opening Home, unless reduced motion is active |
-| Hero headlines | Change with scroll progress through three stages |
+| Hero headlines | Change with scroll progress through four stages, starting with the name |
 | Hero photo | Responds subtly to scroll and mouse movement |
 | Section reveals | Fade and slide into view |
 | Hover states | Apply to links, skill chips, cards, and the portrait |
 | Pause motion | Disables motion and saves the choice in local storage |
 
-The work panels summarize responsibilities documented in the original résumé and portfolio. They do not claim separately measured project outcomes.
+Seven project pictures are illustrations and are labelled that way when opened.
 
 ## After editing
 
-Open the page on desktop and a narrow screen. Check navigation, the five expandable controls, all download links, and the contact actions. Scroll through the hero and lower sections. Try the motion toggle and keyboard navigation.
+Open the page on desktop and a narrow screen. Check navigation, the project viewer and filters, the expandable controls, all download links, and the contact actions. Scroll through the hero and lower sections. Try the motion toggle and keyboard navigation.
 
-Editing GitHub updates the repository. GitHub Pages then updates the live site automatically, usually within a few minutes.
+Files uploaded to the `main` branch go live on GitHub Pages within a few minutes.
 
 ## Dependencies and assets
 
-Everything needed to render the website is in this repository. It uses browser APIs and a system-font stack, with no external JavaScript or CSS packages. The SVG icons are part of `index.html`; the separate SVG asset is the favicon. Netlify may add its own hosting badge to the published page; that badge is not part of the authored website source.
+Everything needed to render the website is in this repository. It uses browser APIs and a system-font stack, with no external JavaScript or CSS packages. The SVG icons are part of `index.html`; the separate SVG asset is the favicon.
