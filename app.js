@@ -40,7 +40,8 @@
     const rect = scene.getBoundingClientRect();
     const distance = small.matches ? Math.max(scene.offsetHeight * .65, 1) : Math.max(scene.offsetHeight - window.innerHeight, 1);
     const progress = Math.min(1, Math.max(0, -rect.top / distance));
-    const stage = paused ? 0 : Math.min(2, Math.floor(progress * 3));
+    const stage = paused ? 0 : Math.min(3, Math.floor(progress * 4));
+    scene.classList.toggle('shows-name', stage > 0);
     headlines.forEach((el, i) => el.classList.toggle('is-active', i === stage));
     indicators.forEach((el, i) => el.classList.toggle('is-active', i === stage));
     photo.style.transform = paused ? 'translateX(-50%)' : `translateX(calc(-50% + ${pointerX * 8}px)) translateY(${progress * 20 + pointerY * 6}px) scale(${1 + progress * .085})`;
@@ -76,7 +77,7 @@
   let introSeen = false;
   try { introSeen = sessionStorage.getItem('dorcus-intro-seen') === '1'; } catch {}
   if (!paused && !introSeen && (!location.hash || location.hash === '#home')) {
-    loader.hidden = false;
+    loader.hidden = false; root.classList.add('has-intro');
     try { sessionStorage.setItem('dorcus-intro-seen', '1'); } catch {}
     setTimeout(() => loader.classList.add('is-leaving'), 1050);
     setTimeout(() => { loader.hidden = true; }, 1600);
